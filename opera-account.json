@@ -1,11 +1,11 @@
 {
-  "username": "DBAD513F124501495149C4DE53E8008DCE6ECBC6",
-  "password": "eyJhbGciOiJFQ0RILUVTK0EyNTZLVyIsImN0eSI6IkpXVCIsImVuYyI6IkEyNTZHQ00iLCJlcGsiOnsia3R5IjoiRUMiLCJjcnYiOiJQLTI1NiIsIngiOiJ4cGN0T25veG1OWnhPTEgwSEktUHFsOUJOek5kMy04QnZmR2xscE9XNlBZIiwieSI6IlB5ZU0wazFMZzYyVnNMZ2lRSTh0MTgwN3NLYXdRZEdET0ZNcHYxNjNDNEEifX0.rI3Fgw1iKBkJCm1nec3NPWpQxuJzcWf652oTT0KKYOPMYNrTjSwXdw.J9jSciUARwQ7IkWZ.X1gkaO7kSQbvSwp4dQmxTZcGIESYFBZTNv7QvpfAW4Lhje0Gxue3rsQjbJJhzIgpeL1OVcru0NXzDHKzSTk3iQMG-bE2pIOnKqy3UF9I2zcjnfam9Y--CtkfldG5IqBg4gsO3iHjNxzUfifZUGLswu_AtTUXqpWbpkvRxDUTe0fAIWjYc2mQYFAu-UaI2a7YshdmJ4_FazE8Da7ipD1r8XgDoPfKBjjmGOa0SZcgByqCn1hpSZERb8c77Fv64IjvV5KYV3izwHJp8uR0uuZsJ7EHlV80Q75eX5tkn3E2zCAa2pbxzDvGuCMf_6V_24c6l1bn8KOMqFi_xlFpxwSA13LbCvFeVG2bc3c5C-0uzJk4dOub7Hk7Ac73axWbqbeYXTyjsR0LdC1iNuM3_BUyzXMJX6e8bCncjDSG4ad6JkOa6qaouEs9S5KiYe7dJCZ5ny6QMJnLvA.xF7InODp2Ni5YX9l_HwJPw",
+  "username": "44BF0EFFAC7F7715B667557C34472D865216C598",
+  "password": "eyJhbGciOiJFQ0RILUVTK0EyNTZLVyIsImN0eSI6IkpXVCIsImVuYyI6IkEyNTZHQ00iLCJlcGsiOnsia3R5IjoiRUMiLCJjcnYiOiJQLTI1NiIsIngiOiJOWGwxZ0h5eWFETWFmamNSQUtEMVBGVEpwWDJSeFJ3RDJTQWpyMFRJZUx3IiwieSI6IlZTdVllQVUyTXR2MHlndlE2Y0pwMTAzOEgyTXZJcGNTNjBTQ09CNUdzSEUifX0.L6NuMSPkMGTFHX1D8zT2KVi9SJMFHEv4GWWc9oBhniiYn6HvmA_iRQ.g6cmARxrpbyTgfFr.kF5vAbjgYY8CeFzwmmyb5Wl9yzbvBSlf9GlsRNFpuO39an0-hLk2siilcKIfR-DOHIbA7QppAuxemi0xvkClZcC_kE2NpetkH4XRmeaPA8AzqzCtO_vdUuXqnApKjr_UNQqpcr0nEiGQNp1wfi-aKTlMAQhjdSMnRAlDv7Zb5MDpAvVI6cqbql2Ckbfhc_ljUsmjC-KWnml_UjjmjjfY6DgyzTdAEgvHKE7_3s6dYxtuqnorJWXJ3ib7CBGu6Hf9rFHJq624QYpLjPvPI_imO4MAAA3ZmkLZYzuej50hUY4szYCSLNRY56YGW8mB0bNuPtwUGYd6U2Gpj15vS5rEiohPngE1vntHeZhbQo-0fdQP6AJgI_vb49JEnva8S3Vo8NJmSjv1zIXsH0iqA69bUKxUFzCH-0orgsl5aL-4IifaUqmLPYIKBklfwL8n-WHT2PC_HxV29Qs.0233uxA_qDzkRTlMYkTGZA",
   "landings": [
     {
       "tag": "Opera-亚洲1",
       "loc": "亚洲",
-      "ip": "77.111.246.46",
+      "ip": "77.111.246.56",
       "port": 443,
       "host": "as0.sec-tunnel.com"
     },
@@ -19,70 +19,70 @@
     {
       "tag": "Opera-亚洲3",
       "loc": "亚洲",
-      "ip": "77.111.246.126",
+      "ip": "77.111.246.64",
       "port": 443,
       "host": "as2.sec-tunnel.com"
     },
     {
       "tag": "Opera-亚洲4",
       "loc": "亚洲",
-      "ip": "77.111.246.63",
+      "ip": "77.111.246.126",
       "port": 443,
       "host": "as3.sec-tunnel.com"
     },
     {
       "tag": "Opera-欧洲1",
       "loc": "欧洲",
-      "ip": "77.111.246.45",
+      "ip": "77.111.246.24",
       "port": 443,
       "host": "eu0.sec-tunnel.com"
     },
     {
       "tag": "Opera-欧洲2",
       "loc": "欧洲",
-      "ip": "77.111.246.18",
+      "ip": "77.111.246.36",
       "port": 443,
       "host": "eu1.sec-tunnel.com"
     },
     {
       "tag": "Opera-欧洲3",
       "loc": "欧洲",
-      "ip": "77.111.246.14",
+      "ip": "77.111.246.62",
       "port": 443,
       "host": "eu2.sec-tunnel.com"
     },
     {
       "tag": "Opera-欧洲4",
       "loc": "欧洲",
-      "ip": "77.111.246.63",
+      "ip": "77.111.246.64",
       "port": 443,
       "host": "eu3.sec-tunnel.com"
     },
     {
       "tag": "Opera-美洲1",
       "loc": "美洲",
-      "ip": "77.111.246.53",
+      "ip": "77.111.246.46",
       "port": 443,
       "host": "am0.sec-tunnel.com"
     },
     {
       "tag": "Opera-美洲2",
       "loc": "美洲",
-      "ip": "77.111.246.50",
+      "ip": "77.111.246.40",
       "port": 443,
       "host": "am1.sec-tunnel.com"
     },
     {
       "tag": "Opera-美洲3",
       "loc": "美洲",
-      "ip": "77.111.246.14",
+      "ip": "77.111.246.63",
       "port": 443,
       "host": "am2.sec-tunnel.com"
     },
     {
       "tag": "Opera-美洲4",
       "loc": "美洲",
-      "ip": "77.111.246.62",
+      "ip": "77.111.246.126",
       "port": 443,
       "host": "am3.sec-tunnel.com"
     }
