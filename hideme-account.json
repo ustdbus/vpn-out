@@ -2,30 +2,30 @@
   "service": "hide.me",
   "type": "socks5",
   "server_count": 3,
-  "updatedAt": "2026-12-24T23:50:12Z",
+  "updatedAt": "2026-12-25T23:37:22Z",
   "servers": [
     {
       "name": "USA",
       "host": "107.150.41.226",
-      "port": 23587,
-      "ttl": 60
-    },
-    {
-      "name": "Netherlands",
-      "host": "213.111.146.36",
-      "port": 13913,
+      "port": 26169,
       "ttl": 60
     },
     {
       "name": "Switzerland",
       "host": "185.195.71.218",
-      "port": 45859,
+      "port": 43147,
+      "ttl": 60
+    },
+    {
+      "name": "Netherlands",
+      "host": "213.111.146.36",
+      "port": 22825,
       "ttl": 60
     }
   ],
   "node_links": [
-    "socks5://107.150.41.226:23587#HideMe-%E7%BE%8E%E5%9B%BD",
-    "socks5://213.111.146.36:13913#HideMe-%E8%8D%B7%E5%85%B0",
-    "socks5://185.195.71.218:45859#HideMe-%E7%91%9E%E5%A3%AB"
+    "socks5://107.150.41.226:26169#HideMe-%E7%BE%8E%E5%9B%BD",
+    "socks5://185.195.71.218:43147#HideMe-%E7%91%9E%E5%A3%AB",
+    "socks5://213.111.146.36:22825#HideMe-%E8%8D%B7%E5%85%B0"
   ]
 }
